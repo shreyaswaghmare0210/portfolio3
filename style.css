@@ -373,11 +373,11 @@ body{
 /* RIGHT CONTENT */
 
 .about-content{
-  max-width:520px;
+  margin: 0 auto;
+  max-width:1200px;
 }
 
 .about-content p{
-  line-height:1.8;
   color:#bdbdbd;
   margin-bottom:30px;
 }
@@ -1306,11 +1306,12 @@ position:relative;
 }
 
 .faq-image{
-width:100%;
+width:80%;
+height: auto;
 border-radius:20px;
 }
 
-.chat-bubble{
+/* .chat-bubble{
 position:absolute;
 top:40px;
 right:-40px;
@@ -1328,7 +1329,7 @@ justify-content:center;
 margin:auto;
 margin-top:10px;
 font-size:20px;
-}
+} */
 
 /* RIGHT */
 
@@ -1388,12 +1389,13 @@ width: 1200px;
 }
 
 .contact-card{
-width: 100%;
+max-width: 900px;
 height: auto;
 position:relative;
 background:linear-gradient(120deg,#15161a,#2b1f14);
 border-radius:25px;
-margin: 80px auto;
+margin: 0px auto;
+margin-bottom: 80px;
 padding:80px;
 align-items: center;
 overflow:hidden;
